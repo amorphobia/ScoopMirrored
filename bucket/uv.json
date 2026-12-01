@@ -1,20 +1,20 @@
 {
-    "version": "0.13.10",
+    "version": "0.13.11",
     "description": "An extremely fast Python package installer and resolver, written in Rust.",
     "homepage": "https://docs.astral.sh/uv/",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
             "url": "https://mirrors.ustc.edu.cn/github-release/astral-sh/uv/LatestRelease/uv-x86_64-pc-windows-msvc.zip",
-            "hash": "297b3881fe1adfb922becc2c1613202abb41dc83ea5ff43d472aa087ca1f8683"
+            "hash": "a3d41202a941be98284f1bd00dd469e9a2450e2207885b1db85b8680ba843b8b"
         },
         "32bit": {
             "url": "https://mirrors.ustc.edu.cn/github-release/astral-sh/uv/LatestRelease/uv-i686-pc-windows-msvc.zip",
-            "hash": "ea400c4d77a201e300b986387d83a65b26080bd5154b90e339de73395b08ce84"
+            "hash": "06cc6bedb38929eb50073f93ef47af13c6e1cc83b7b77a66f1020ecd49dde5e9"
         },
         "arm64": {
             "url": "https://mirrors.ustc.edu.cn/github-release/astral-sh/uv/LatestRelease/uv-aarch64-pc-windows-msvc.zip",
-            "hash": "f223bcd3fa010174ffeeb885cc1d5334bb81388640c65baa5b8b42b47017337e"
+            "hash": "5713e09f307eca35e4dbf01decf0890938286837746995b43c818f2ad9930ab0"
         }
     },
     "bin": [
